@@ -1,6 +1,6 @@
 # Shadowrun 2E: Fields of Fire
 
-A Foundry VTT V13 module bringing *Fields of Fire* (FASA 7114) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The mercenary Field Pack (book p.26–72): weapons, ammunition, armor, gear, vehicles and vehicle mods.
+A Foundry VTT module bringing *Fields of Fire* (FASA 7114) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The mercenary Field Pack (book p.26–72): weapons, ammunition, armor, gear, vehicles and vehicle mods.
 
 ## Contents
 
@@ -20,7 +20,7 @@ A Foundry VTT V13 module bringing *Fields of Fire* (FASA 7114) to the [Shadowrun
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.9.0 or later
 
 ## Installation

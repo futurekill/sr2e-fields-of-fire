@@ -23,3 +23,6 @@ Manual checks for a live Foundry world with the sr2e system and this module enab
 - [ ] Each vehicle (Devil Rat APC, Steel Lynx, Condor II…) drags onto a scene; the sheet's stats match the book page.
 - [ ] Install **Ablative Vehicle Armor (Level 2)** on a vehicle: Armor rises by 4, never above the vehicle's Body (p.72).
 - [ ] A smoke generator mod installs and is listed on the vehicle; the Workshop doesn't offer to edit these mods.
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.
